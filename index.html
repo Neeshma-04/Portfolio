@@ -17,9 +17,6 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Poppins:wght@300;400;500;600&display=swap">
 <style>
-/* Design C: a polished "marketing portfolio" in black, white and blush, with a fine-line botanical touch.
-   Work is organised by marketing skill, reachable from round icon buttons, and every piece gets a visual
-   preview (a mock cover) with a "view the piece" call to action and objective / process / result notes. */
 :root {
   --bg: #ffffff;
   --soft: #f7f2ef;        /* blush-white panels */
@@ -111,6 +108,9 @@ em { font-family: var(--f-head); font-style: italic; color: var(--rose); }
 .c-sand { background: var(--cover-c); color: var(--ink); }
 .c-line { background: var(--bg); color: var(--ink); border: 1px solid var(--line); }
 .cover .deco { position: absolute; right: -20px; top: 40px; width: 140px; opacity: .5; }
+.cover .bottle { position: absolute; right: 9%; top: 50%; transform: translateY(-50%); height: 56%; width: auto; }
+.cover.with-art .ttl { max-width: 60%; }
+#gtm .cover .brand { max-width: calc(100% - 150px); }
 .piece h3 { font-size: 1.2rem; line-height: 1.25; }
 .notes { display: grid; gap: 6px; font-size: .88rem; color: var(--muted); }
 .notes b { color: var(--ink); font-weight: 500; }
@@ -237,6 +237,7 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     <div class="wrap">
       <p>Explore by skill</p>
       <ul>
+        <li><a href="#gtm"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="11" cy="13" r="8"/><circle cx="11" cy="13" r="4"/><path d="M11 13 19 5M16 5h3v3"/></svg></span>GTM strategy</a></li>
         <li><a href="#onboarding"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5h7a3 3 0 0 1 3 3v12a2 2 0 0 0-2-2H4z"/><path d="M20 5h-4a2 2 0 0 0-2 2"/><path d="M20 5v13h-6"/></svg></span>Enablement</a></li>
         <li><a href="#content"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M14 3H6a1 1 0 0 0-1 1v16a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V8z"/><path d="M14 3v5h5M8 13h8M8 17h6"/></svg></span>Content</a></li>
         <li><a href="#stories"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 10h8M8 13h5"/></svg></span>Customer stories</a></li>
@@ -246,6 +247,51 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
       </ul>
     </div>
   </nav>
+
+  <section class="area" id="gtm">
+    <div class="wrap">
+      <div class="area-head">
+        <div><span class="kicker">Go-to-market strategy</span><h2>From audit to <em>launch plan.</em></h2></div>
+        <p>An independent case study of Estée Lauder's Advanced Night Repair: what the brand does today, built from public sources, and the 12-month US go-to-market plan I would run next.</p>
+      </div>
+      <div class="spot">
+        <div class="l">
+          <span class="kicker">Case study</span>
+          <h3>Advanced Night Repair: a GTM case study</h3>
+          <svg viewBox="0 0 120 120" aria-hidden="true"><use href="#sprig"/></svg>
+        </div>
+        <div class="r">
+          <dl>
+            <dt>Objective</dt><dd>Win new clients for an icon launched in 1982 over the next 12 months, without discounting it.</dd>
+            <dt>Process</dt><dd>Read the company's latest results, audited the product, prices, campaigns and channels, and sized the market with Circana and McKinsey data. Every fact is sourced.</dd>
+            <dt>Result</dt><dd>A full plan: audience and personas, positioning and messaging, pricing tiers, five GTM motions, launch phases, sales enablement, KPIs and budget.</dd>
+          </dl>
+          <div class="stats">
+            <div class="stat"><b>24</b><span>slides</span></div>
+            <div class="stat"><b>5</b><span>GTM motions</span></div>
+            <div class="stat"><b>12</b><span>month US plan</span></div>
+          </div>
+        </div>
+      </div>
+      <div class="pieces">
+        <div class="piece">
+          <a class="cover c-dark with-art" href="Neeshma_Mehta_GTM_Case_Study.pdf" target="_blank" rel="noopener"><div class="inner"><span class="type">Case study · PDF</span><span class="ttl">Advanced Night Repair: A GTM Case Study</span><span class="brand">Estée Lauder · independent analysis</span></div><svg class="bottle" viewBox="176 300 220 500" aria-hidden="true"><defs><linearGradient id="gtm-glass" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3A1C10"/><stop offset=".18" stop-color="#7A3E22"/><stop offset=".42" stop-color="#9A5430"/><stop offset=".75" stop-color="#5E2C17"/><stop offset="1" stop-color="#2A140B"/></linearGradient><linearGradient id="gtm-gold" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C6040"/><stop offset=".35" stop-color="#E9D3A6"/><stop offset=".6" stop-color="#C2A16C"/><stop offset="1" stop-color="#6E5236"/></linearGradient><linearGradient id="gtm-bulb" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0E0B0A"/><stop offset=".35" stop-color="#3A3230"/><stop offset="1" stop-color="#0E0B0A"/></linearGradient></defs><path d="M286 312 C 268 312, 258 336, 258 374 L 258 428 L 314 428 L 314 374 C 314 336, 304 312, 286 312 Z" fill="url(#gtm-bulb)"/><rect x="246" y="424" width="80" height="74" rx="6" fill="url(#gtm-gold)"/><path d="M194 588 C 194 546, 228 520, 262 512 L 262 494 L 310 494 L 310 512 C 344 520, 378 546, 378 588 L 378 756 Q 378 784, 350 784 L 222 784 Q 194 784, 194 756 Z" fill="url(#gtm-glass)"/><path d="M214 760 L 214 596 C 216 570, 230 550, 250 540" fill="none" stroke="#F4D9C8" stroke-width="6" stroke-linecap="round" opacity=".22"/><line x1="250" y1="650" x2="322" y2="650" stroke="#C2A16C" stroke-width="2"/><line x1="250" y1="710" x2="322" y2="710" stroke="#C2A16C" stroke-width="2"/></svg><span class="view">Read the case study ↗</span></a>
+          <h3>The full case study</h3>
+          <div class="notes"><span><b>Question:</b> how can the icon win new clients without discounts?</span><span><b>Inside:</b> today's GTM, then a 12-month plan.</span></div>
+        </div>
+        <div class="piece">
+          <a class="cover c-blush" href="Neeshma_Mehta_GTM_Case_Study.pdf#page=4" target="_blank" rel="noopener"><div class="inner"><span class="type">Part 1 · Audit</span><span class="ttl">What the brand is doing today</span><span class="brand">Company · product · channels · market</span></div><span class="view">View the piece ↗</span></a>
+          <h3>Diagnosis</h3>
+          <div class="notes"><span><b>Objective:</b> find what's working and what isn't.</span><span><b>Sources:</b> company results, Circana, McKinsey, retailer pages.</span></div>
+        </div>
+        <div class="piece">
+          <a class="cover c-sand" href="Neeshma_Mehta_GTM_Case_Study.pdf#page=10" target="_blank" rel="noopener"><div class="inner"><span class="type">Part 2 · Plan</span><span class="ttl">The plan it needs next</span><span class="brand">Personas · pricing · motions · KPIs</span></div><svg class="deco sprig" viewBox="0 0 120 120" aria-hidden="true"><use href="#sprig"/></svg><span class="view">View the piece ↗</span></a>
+          <h3>Go-to-market plan</h3>
+          <div class="notes"><span><b>Objective:</b> recruit new clients at full price.</span><span><b>Includes:</b> pricing tiers, five motions, KPIs and budget.</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section class="area" id="onboarding">
     <div class="wrap">
@@ -449,24 +495,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
     target.scrollIntoView({ behavior: calm.matches ? "auto" : "smooth", block: "start" });
     if (target !== document.documentElement) { target.setAttribute("tabindex", "-1"); target.focus({ preventScroll: true }); }
   });
-
-  // Resume buttons. On a normal website the link downloads the PDF by itself. Inside the
-  // Claude preview a page can't start downloads, so the PDF goes to the preview's save prompt.
-  const resumeLinks = document.querySelectorAll("a[data-resume]");
-  if (resumeLinks.length && window.claude && typeof window.claude.use === "function") {
-    let saver = null, pdf = null;
-    window.claude.use("downloads").then(ns => {
-      if (!ns) return;
-      return fetch(resumeLinks[0].getAttribute("href"))
-        .then(r => (r.ok ? r.blob() : null))
-        .then(b => { if (b && b.size) { pdf = b; saver = ns; } });
-    }).catch(() => {});
-    resumeLinks.forEach(a => a.addEventListener("click", e => {
-      if (!saver || !pdf) return;          // not in the preview: let the link work normally
-      e.preventDefault();
-      saver.save({ filename: "Neeshma_Mehta_Resume.pdf", data: pdf }).catch(() => {});
-    }));
-  }
 })();
 </script>
 
