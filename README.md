@@ -12,11 +12,13 @@ I turn complex products into stories people choose. Most recently I was a Produc
 - 4 whitepapers for DataDirect and Corticon
 - A product onboarding guide built from zero, used by new marketing and sales hires and by prospects
 - Sales and partner enablement: battlecards, datasheets, solution briefs and pitch decks
+- A go-to-market case study of Estée Lauder's Advanced Night Repair: today's GTM, then a 12-month US plan
 
 ## What's on the site
 
 | Section | What it shows |
 | --- | --- |
+| GTM strategy | A go-to-market case study of Estée Lauder's Advanced Night Repair, with the full deck as a PDF |
 | Enablement | The onboarding guide, the two product overview whitepapers and the sales kit |
 | Content | Positioning-led articles and the low-code workflow automation series |
 | Customer stories | Global Refuge, VirtualZ and the WinSQL partner webinar |
@@ -35,6 +37,7 @@ Plain HTML, CSS and a little JavaScript in a single `index.html`, with no build 
 | `index.html` | The whole site |
 | `neeshma-mehta.jpg` | Portrait photo |
 | `Neeshma_Mehta_Resume.pdf` | Resume linked from the download buttons |
+| `Neeshma_Mehta_GTM_Case_Study.pdf` | GTM case study deck linked from the GTM strategy section |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 
 ## Run it locally
